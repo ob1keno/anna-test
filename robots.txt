@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# когда сайт переедет на свой домен — раскомментируйте и поправьте адрес
+# Sitemap: https://anna-event.ru/sitemap.xml
